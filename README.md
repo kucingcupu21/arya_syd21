@@ -1,28 +1,52 @@
-# 🌐 Arya Syaddad - Website Portfolio
+# Arya Syaddad – Design Project
 
-## 📖 Pengenalan
-Website portfolio pribadi **Arya Syaddad** dibuat sebagai sarana untuk memperkenalkan diri secara profesional, menampilkan keahlian, serta mendokumentasikan project-project yang pernah dikerjakan.  
-Melalui website ini, diharapkan pengunjung bisa mengenal lebih jauh tentang profil dan karya yang sudah dibuat.
-
----
-
-## ✨ Fitur
-- 🏠 **Beranda**: Menyajikan perkenalan singkat dan navigasi utama.  
-- 👨‍💻 **Tentang Saya**: Berisi informasi pribadi dan deskripsi diri.  
-- 📂 **Projek saya**: Menampilkan daftar project atau karya yang pernah dibuat.  
-- 📞 **Kontak**: Menyediakan informasi untuk menghubungi saya.  
+Project ini berisi desain UI/UX modern untuk website  
+Tujuannya adalah menampilkan konsep visual yang clean, responsif, dan mudah dipahami oleh pengguna.
 
 ---
 
-## 🛠️ Proses Pengembangan
-- **Minggu 1**: Melakukan riset serta mengumpulkan referensi untuk konsep desain website.  
-- **Minggu 2**: Membuat rancangan awal desain menggunakan Figma.  
-- **Minggu 3**: Menyempurnakan prototype di Figma dengan perbaikan tata letak dan pengalaman pengguna.  
-- **Minggu 4**: Memulai tahap pengkodean di Visual Studio Code serta mengintegrasikan repository dengan GitHub untuk version control.  
+## 📌 Pages
 
-## Link Vercel
-[Portfolio](https://arya-syaddad-com.vercel.app/)
+- _Home Page_ – Tampilan utama berisi informasi inti project.
+- _About Page_ – Penjelasan singkat tentang identitas dan tujuan.
+- _resume Page_ – Showcase riwayat hidup tentang saya
+- _Project Page_ – menampilkan suatu project
+- _Contact page_ - Informasi kontak dan form interaksi
 
 ---
 
-🚀 Dibuat dengan semangat belajar, berkembang, dan berbagi.  
+## 🔧 Teknologi & Tools
+
+Project ini didesain dengan memanfaatkan beberapa tools:
+
+- [Figma](https://www.figma.com/design/o4TbsDgwgtx6xbFRHCgi2V/About-Me---Personal-Portfolio-Website-Template--Community-?node-id=3-2&t=8SvcsHbFlly2LaND-1) – Desain UI/UX
+- [GitHub](https://github.com/kucingcupu21/arya-syaddad.com.git) – Repository & version control
+
+---
+
+## 🎨 Preview
+
+Preview desain dapat dilihat di sini:  
+👉 [Design Preview (Figma Link)](https://www.figma.com/) (ganti dengan link project Figma kamu)
+
+---
+
+## 🚀 Progress
+
+- [x] Mencari Referensi
+- [x] Membuat Prototype
+- [x] Mencari Readme
+- [x ] Membuat HTML
+
+---
+
+## 📬 Contact & Social Media
+
+Tetap terhubung dengan saya melalui:
+
+- LinkedIn: [Arya Syaddad](https://www.linkedin.com/in/arya-syaddad-a18b58382/?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app)
+- GitHub: [https://github.com/kucingcupu21/arya-syaddad.com.git)
+
+---
+
+💡 Project ini masih dalam tahap pengembangan. Feedback sangat diterima!
